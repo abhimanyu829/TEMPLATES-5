@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Kavya Raman is an AI product designer in Bengaluru, building voice, legal and money tools for India’s next billion users.`,robots:`max-image-preview:large`,title:`Kavya Raman — AI product designer`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
